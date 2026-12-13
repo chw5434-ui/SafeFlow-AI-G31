@@ -1,0 +1,5 @@
+traffic,baseline,improvement_percentage_points,ci_low,ci_high
+low,fixed,3.1,2.1,4.2
+low,rule,0.7,0.2,1.2
+high,fixed,1.2,0.2,2.2
+high,rule,1.4,0.7,2.2

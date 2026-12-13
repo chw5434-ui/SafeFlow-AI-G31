@@ -1,0 +1,55 @@
+experiment,traffic,system,sessions,initial_insufficient_pct,pred_MAE_s,overrides_pct,unnecessary_ext_s,extensions
+stops+irregular,low,fixed,500,24.2,,24.2,4.608,0.0
+stops+irregular,low,rule,500,22.6,3.575,0.0,12.544,0.746
+stops+irregular,low,ai,500,15.8,3.248,0.0,9.512,0.538
+stops+irregular,high,fixed,500,24.2,,24.2,4.608,0.0
+stops+irregular,high,rule,500,67.6,3.575,0.0,10.307,1.64
+stops+irregular,high,ai,500,50.6,3.248,0.0,7.668,1.446
+very slow (0.30-0.44 m/s),low,fixed,250,100.0,,100.0,0.0,0.0
+very slow (0.30-0.44 m/s),low,rule,250,20.8,3.227,0.0,10.872,0.592
+very slow (0.30-0.44 m/s),low,ai,250,58.4,4.647,0.0,9.477,1.16
+very slow (0.30-0.44 m/s),high,fixed,250,100.0,,100.0,0.0,0.0
+very slow (0.30-0.44 m/s),high,rule,250,42.0,3.227,0.0,8.165,1.364
+very slow (0.30-0.44 m/s),high,ai,250,88.0,4.647,0.0,7.146,2.644
+very fast (2.05-2.50 m/s),low,fixed,250,0.0,,0.0,15.454,0.0
+very fast (2.05-2.50 m/s),low,rule,250,0.0,0.104,0.0,9.874,0.0
+very fast (2.05-2.50 m/s),low,ai,250,0.0,0.129,0.0,10.116,0.0
+very fast (2.05-2.50 m/s),high,fixed,250,0.0,,0.0,15.454,0.0
+very fast (2.05-2.50 m/s),high,rule,250,0.0,0.104,0.0,4.874,0.0
+very fast (2.05-2.50 m/s),high,ai,250,0.0,0.129,0.0,5.116,0.0
+noise sd=0.05 m/s,low,fixed,500,4.8,,4.8,9.765,0.0
+noise sd=0.05 m/s,low,rule,500,2.4,0.709,0.0,10.295,0.102
+noise sd=0.05 m/s,low,ai,500,2.0,0.747,0.0,10.848,0.058
+noise sd=0.05 m/s,high,fixed,500,4.8,,4.8,9.765,0.0
+noise sd=0.05 m/s,high,rule,500,5.6,0.709,0.0,5.611,0.22
+noise sd=0.05 m/s,high,ai,500,4.0,0.747,0.0,6.203,0.156
+noise sd=0.10 m/s,low,fixed,500,4.8,,4.8,9.765,0.0
+noise sd=0.10 m/s,low,rule,500,2.2,0.764,0.0,10.28,0.1
+noise sd=0.10 m/s,low,ai,500,2.2,0.811,0.0,11.025,0.068
+noise sd=0.10 m/s,high,fixed,500,4.8,,4.8,9.765,0.0
+noise sd=0.10 m/s,high,rule,500,6.2,0.764,0.0,5.644,0.22
+noise sd=0.10 m/s,high,ai,500,4.4,0.811,0.0,6.326,0.166
+noise sd=0.20 m/s,low,fixed,500,4.8,,4.8,9.765,0.0
+noise sd=0.20 m/s,low,rule,500,2.2,0.956,0.0,10.799,0.112
+noise sd=0.20 m/s,low,ai,500,1.8,0.922,0.0,11.099,0.068
+noise sd=0.20 m/s,high,fixed,500,4.8,,4.8,9.765,0.0
+noise sd=0.20 m/s,high,rule,500,6.4,0.956,0.0,6.29,0.234
+noise sd=0.20 m/s,high,ai,500,4.4,0.922,0.0,6.364,0.152
+margin=3s,low,fixed,500,4.8,,4.8,9.765,0.0
+margin=3s,low,rule,500,9.8,0.684,0.0,3.775,0.372
+margin=3s,low,ai,500,6.0,0.727,0.0,4.332,0.252
+margin=3s,high,fixed,500,4.8,,4.8,9.765,0.0
+margin=3s,high,rule,500,9.8,0.684,0.0,3.775,0.372
+margin=3s,high,ai,500,6.0,0.727,0.0,4.332,0.252
+margin=5s,low,fixed,500,4.8,,4.8,9.765,0.0
+margin=5s,low,rule,500,5.2,0.684,0.0,5.568,0.222
+margin=5s,low,ai,500,4.0,0.727,0.0,6.147,0.154
+margin=5s,high,fixed,500,4.8,,4.8,9.765,0.0
+margin=5s,high,rule,500,5.2,0.684,0.0,5.568,0.222
+margin=5s,high,ai,500,4.0,0.727,0.0,6.147,0.154
+margin=10s,low,fixed,500,4.8,,4.8,9.765,0.0
+margin=10s,low,rule,500,2.8,0.684,0.0,10.273,0.104
+margin=10s,low,ai,500,2.0,0.727,0.0,10.789,0.058
+margin=10s,high,fixed,500,4.8,,4.8,9.765,0.0
+margin=10s,high,rule,500,2.8,0.684,0.0,10.273,0.104
+margin=10s,high,ai,500,2.0,0.727,0.0,10.789,0.058

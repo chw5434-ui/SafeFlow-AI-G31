@@ -1,0 +1,7 @@
+traffic,system,sessions,initial_insufficient_%,pred_MAE_s,initial_pred_bias_s,unnecessary_ext_s,extensions_per_crossing,overrides_%,override_s_mean,veh_red_s,veh_delay_s_per_vehicle
+low,fixed,1000,5.2,,,9.578,0.0,5.2,0.344,20.344,19.28
+low,rule,1000,2.8,0.709,-1.161,10.18,0.101,0.0,0.0,20.947,19.93
+low,ai,1000,2.1,0.751,0.101,10.804,0.06,0.0,0.0,21.57,20.406
+high,fixed,1000,5.2,,,9.578,0.0,5.2,0.344,20.344,18.917
+high,rule,1000,5.4,0.709,-1.161,5.539,0.231,0.0,0.0,16.305,15.515
+high,ai,1000,4.0,0.751,0.101,6.171,0.163,0.0,0.0,16.937,16.052
