@@ -6,7 +6,9 @@ import csv
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
+import tempfile
 import sys
 import threading
 import webbrowser
@@ -14,6 +16,68 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
 ROOT = Path(__file__).resolve().parent
 os.chdir(ROOT)
+
+# Some browser uploads flatten the project into a single directory.
+# Restore only known files. Existing package files and results take priority.
+PROJECT_FILES = {
+    "g31sim": (
+        "__init__.py",
+        "config.py",
+        "control.py",
+        "experiments.py",
+        "features.py",
+        "group_live.py",
+        "live.py",
+        "model.py",
+        "pedestrians.py",
+        "plots.py",
+        "sensitivity.py",
+        "traffic.py",
+        "validate_sind.py",
+    ),
+    "outputs": (
+        "fig1_primary_metric.png",
+        "fig2_secondary_metrics.png",
+        "fig3_robustness.png",
+        "fig4_prediction_error_by_type.png",
+        "fig5_by_pedestrian_type.png",
+        "model_metrics.json",
+        "paired_bootstrap_exploratory.csv",
+        "pedestrian_dataset.csv.gz",
+        "results_main_by_type.csv",
+        "results_main_per_session.csv",
+        "results_main_summary.csv",
+        "results_robustness_per_session.csv",
+        "results_robustness_summary.csv",
+        "rf_model.joblib",
+    ),
+}
+
+
+def restore_project_layout():
+    for folder, names in PROJECT_FILES.items():
+        directory = ROOT / folder
+        for name in names:
+            source = ROOT / name
+            destination = directory / name
+            if destination.exists() or not source.is_file():
+                continue
+            directory.mkdir(exist_ok=True)
+            with tempfile.TemporaryDirectory(dir=directory) as staging:
+                staged = Path(staging) / name
+                shutil.copyfile(source, staged)
+                if not destination.exists():
+                    staged.replace(destination)
+
+    required = ("model.py", "group_live.py", "control.py", "config.py",
+                "traffic.py", "features.py", "pedestrians.py")
+    missing = [name for name in required if not (ROOT / "g31sim" / name).is_file()]
+    if missing:
+        raise SystemExit("Missing project files: " + ", ".join(missing))
+
+
+restore_project_layout()
+
 from g31sim.model import OUT, load_model, train
 from g31sim.group_live import GroupCrossing
 MODEL = None
