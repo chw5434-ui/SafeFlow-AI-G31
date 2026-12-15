@@ -1,0 +1,17 @@
+{
+  "run_id": "20261214_211948_soak",
+  "command": "soak",
+  "started": "2026-12-14T21:19:48.402986",
+  "host": "http://127.0.0.1:8765",
+  "period_s": 0.1,
+  "fast": false,
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "BOOK-4V85SGD6BD",
+  "n": null,
+  "minutes": 65.0,
+  "note": "unattended, laptop + Arduino",
+  "finished": "2026-12-14T22:24:58.539406",
+  "total_s": 3910.1,
+  "interrupted": false
+}

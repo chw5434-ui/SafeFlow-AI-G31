@@ -22,7 +22,7 @@ MAX_SESSION_S = 120.0          # hard cap so a session can never run forever
 #
 # Speeds (truncated normal; sd chosen so the 15th percentile matches the source
 # where one is reported: sd = (mean - p15) / 1.036)
-#   adult    [A] Korean field survey, 4,429 pedestrians: <=64 y mean 1.29 m/s,
+#   adult    [A] Korean field survey, 4,857 pedestrians: <=64 y mean 1.29 m/s,
 #                15th pct 1.00 m/s  (KoreaScience CFKO201904533864584;
 #                JAKO202025551105671)
 #   elderly  [A] same survey, >=65 y: mean 1.13 m/s, 15th pct 0.85 m/s

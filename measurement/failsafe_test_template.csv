@@ -1,0 +1,6 @@
+﻿test_no,case,how,time_cut_s (영상 시간),time_flash_s (영상 시간),seconds_to_failsafe,recovered_by_next_start (Y/N),video_file,note
+1,controller stopped during WALK,loop_logger.py를 Ctrl+C로 중단 → 서버에 명령이 끊김,,,,,,
+2,controller stopped during vehicle GREEN,위와 같음 (차량 녹색 구간에서),,,,,,
+3,server stopped,run.py 창에서 Ctrl+C,,,,,,
+4,browser tab closed during WALK,대시보드로 실행 중 탭 닫기,,,,,,
+5,USB cable pulled (USB 전원만 사용 시),USB 분리 → 보드 전원이 함께 꺼지는지 기록,,,,,,

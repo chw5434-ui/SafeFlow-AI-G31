@@ -1,0 +1,107 @@
+{
+  "runs": [
+    "20261214_204236_trials"
+  ],
+  "dry_run_fast_mode": false,
+  "notes": [
+    "laptop Samsung Galaxybook4 + Arduino Uno, COM3"
+  ],
+  "total_run_time_min": 21.5,
+  "trials_attempted": 30,
+  "trials_completed": 30,
+  "completion_rate_pct": 100.0,
+  "cycles_total": 12889,
+  "cycles_ok": 12889,
+  "request_errors": 0,
+  "error_rate_pct": 0.0,
+  "step_latency_ms": {
+    "n": 12889,
+    "median": 16.43,
+    "p95": 29.23,
+    "p99": 40.52,
+    "max": 104.87
+  },
+  "cycle_period_ms": {
+    "median": 100.0,
+    "p95": 100.5,
+    "over_150ms_pct": 0.0
+  },
+  "failsafe_gaps_over_2s": 0,
+  "max_gap_ms": 200.1,
+  "uptime_pct": 100.0,
+  "interlock_violations": 0,
+  "signal_changes": 151,
+  "led_target_met_by_step_latency": true,
+  "ai_live": {
+    "insufficient": 10,
+    "n": 30,
+    "insufficient_pct": 33.3,
+    "mean_unnecessary_red_s": 8.97,
+    "extensions_per_trial": 1.13,
+    "overrides": 0,
+    "mean_mae_s": 3.78
+  },
+  "rule_live": {
+    "insufficient": 10,
+    "n": 30,
+    "insufficient_pct": 33.3,
+    "mean_unnecessary_red_s": 12.51,
+    "extensions_per_trial": 1.33,
+    "overrides": 0,
+    "mean_mae_s": 4.08
+  },
+  "fixed_live": {
+    "insufficient": 11,
+    "n": 30,
+    "overrides": 11
+  },
+  "per_hour": {
+    "ai_misses_per_h": 27.92,
+    "ai_overrides_per_h": 0.0,
+    "request_errors_per_h": 0.0
+  },
+  "by_scenario": [
+    {
+      "scenario": "combined",
+      "n": 3,
+      "ai_insufficient": 3,
+      "rule_insufficient": 3,
+      "ai_ext": 3.67
+    },
+    {
+      "scenario": "long_stop",
+      "n": 3,
+      "ai_insufficient": 3,
+      "rule_insufficient": 3,
+      "ai_ext": 4.0
+    },
+    {
+      "scenario": "normal",
+      "n": 15,
+      "ai_insufficient": 0,
+      "rule_insufficient": 0,
+      "ai_ext": 0.07
+    },
+    {
+      "scenario": "reverse",
+      "n": 3,
+      "ai_insufficient": 1,
+      "rule_insufficient": 2,
+      "ai_ext": 0.67
+    },
+    {
+      "scenario": "slow",
+      "n": 3,
+      "ai_insufficient": 2,
+      "rule_insufficient": 1,
+      "ai_ext": 2.0
+    },
+    {
+      "scenario": "stops",
+      "n": 3,
+      "ai_insufficient": 1,
+      "rule_insufficient": 1,
+      "ai_ext": 0.67
+    }
+  ]
+}

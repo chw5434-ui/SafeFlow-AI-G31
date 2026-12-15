@@ -1,8 +1,15 @@
 @echo off
 cd /d "%~dp0"
+set "PY=python"
 where py >nul 2>&1
-if %errorlevel%==0 (set "PY=py -3") else (set "PY=python")
-%PY% -c "import sys; assert sys.version_info >= (3,11), 'Python 3.11 or newer required'"
+if %errorlevel%==0 (
+  set "PY=py -3"
+  py -3.13 -c "1" >nul 2>&1 && set "PY=py -3.13"
+  py -3.11 -c "1" >nul 2>&1 && set "PY=py -3.11"
+  py -3.12 -c "1" >nul 2>&1 && set "PY=py -3.12"
+)
+rem pinned pandas / scikit-learn have wheels for Python 3.11-3.13 only (failure log F15)
+%PY% -c "import sys; assert (3,11) <= sys.version_info[:2] <= (3,13), 'Python 3.11-3.13 required'"
 if errorlevel 1 goto fail
 %PY% -m venv .venv
 if errorlevel 1 goto fail

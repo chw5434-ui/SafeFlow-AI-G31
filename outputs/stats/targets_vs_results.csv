@@ -1,0 +1,6 @@
+target,result,met
+Vehicle mean delay -15% vs fixed,high -15.1% / low +5.8%,high only
+"Prediction MAE <= 1.5 s (test, every 1 s decision)",1.69 s,no
+Pedestrian-vehicle signal conflicts = 0,0 in simulation (occupancy interlock); hardware: see measurement/,simulation yes; hardware pending
+Decision -> LED latency <= 2.0 s,see measurement/ summary,pending
+P90 coverage 90%,not measurable: P90 quantile model not implemented,not implemented

@@ -1,0 +1,20 @@
+{
+  "multipliers": {
+    "adult": 1.0127980080816468,
+    "elderly": 1.61991838861082,
+    "child": 1.9471088337963058,
+    "limited_mobility": 2.1660913998409064
+  },
+  "stops_per_crossing_base": {
+    "adult": 0.0377643504531722,
+    "elderly": 0.24847746650426308,
+    "child": 0.35510887772194305,
+    "limited_mobility": 0.7449664429530202
+  },
+  "stops_per_crossing_memoryless": {
+    "adult": 0.03224181360201511,
+    "elderly": 0.2423469387755102,
+    "child": 0.3382113821138211,
+    "limited_mobility": 0.8051948051948052
+  }
+}

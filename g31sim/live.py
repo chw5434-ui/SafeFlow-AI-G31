@@ -121,7 +121,8 @@ class LiveCrossing:
                     if not self.override[k]: self.override_count[k]+=1
                 self.override[k]=on
             if self.actual is not None:
-                # keep animating until all 3 shadow systems have released.
+                # keep animating until all 3 shadow systems have released; selected
+                # controller drives the physical lights, if connected.
                 if t >= max(self.release_at(k) for k in self.timers)+C.ALL_RED_S-1e-8:
                     self._phase('done'); self.done=True
         # Drive only selected system; vehicles are illustrative for that system.

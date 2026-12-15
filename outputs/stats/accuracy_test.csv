@@ -1,0 +1,3 @@
+model,n,mae_s,rmse_s,bias_s,under_pct
+Rule (distance/speed),1804,1.695,4.65,-1.181,71.2
+Random Forest (final),1804,1.688,4.474,-0.429,30.2

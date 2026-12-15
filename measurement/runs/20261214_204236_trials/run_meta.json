@@ -1,0 +1,17 @@
+{
+  "run_id": "20261214_204236_trials",
+  "command": "trials",
+  "started": "2026-12-14T20:42:36.373099",
+  "host": "http://127.0.0.1:8765",
+  "period_s": 0.1,
+  "fast": false,
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "BOOK-4V85SGD6BD",
+  "n": 30,
+  "minutes": null,
+  "note": "laptop Samsung Galaxybook4 + Arduino Uno, COM3",
+  "finished": "2026-12-14T21:04:06.155593",
+  "total_s": 1289.8,
+  "interrupted": false
+}

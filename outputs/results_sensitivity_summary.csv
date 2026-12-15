@@ -1,0 +1,39 @@
+variant,traffic,system,initial_insufficient_pct,limited_mobility_insufficient_pct,pred_MAE_s,unnecessary_ext_s,overrides_pct
+base,low,fixed,4.4,25.32,,9.57,4.4
+base,low,rule,2.0,10.39,0.7,10.02,0.0
+base,low,ai,1.5,7.79,0.75,10.8,0.0
+base,high,fixed,4.4,25.32,,9.57,4.4
+base,high,rule,6.6,26.62,0.7,5.4,0.0
+base,high,ai,4.0,13.64,0.75,6.11,0.0
+memoryless,low,fixed,5.5,31.61,,9.62,5.5
+memoryless,low,rule,1.5,9.68,0.75,10.16,0.0
+memoryless,low,ai,0.5,3.23,0.69,10.16,0.0
+memoryless,low,ai_base_model,0.5,3.23,0.72,10.42,0.0
+memoryless,high,fixed,5.5,31.61,,9.62,5.5
+memoryless,high,rule,7.5,31.61,0.75,5.67,0.0
+memoryless,high,ai,3.6,12.9,0.69,5.58,0.0
+memoryless,high,ai_base_model,4.3,18.06,0.72,5.92,0.0
+stops x0.5,low,fixed,1.7,9.87,,10.08,1.7
+stops x0.5,low,rule,0.5,3.29,0.46,9.78,0.0
+stops x0.5,low,ai,0.5,3.29,0.41,10.21,0.0
+stops x0.5,low,ai_base_model,0.4,2.63,0.53,10.79,0.0
+stops x0.5,high,fixed,1.7,9.87,,10.08,1.7
+stops x0.5,high,rule,2.6,12.5,0.46,5.05,0.0
+stops x0.5,high,ai,1.4,7.24,0.41,5.4,0.0
+stops x0.5,high,ai_base_model,0.9,3.95,0.53,5.93,0.0
+stops x2,low,fixed,10.3,46.05,,9.05,10.3
+stops x2,low,rule,8.3,32.24,1.37,10.28,0.0
+stops x2,low,ai,5.3,19.08,1.78,12.89,0.0
+stops x2,low,ai_base_model,7.0,27.63,1.38,10.7,0.0
+stops x2,high,fixed,10.3,46.05,,9.05,10.3
+stops x2,high,rule,13.6,44.74,1.37,5.88,0.0
+stops x2,high,ai,8.8,26.32,1.78,8.44,0.0
+stops x2,high,ai_base_model,11.0,36.84,1.38,6.27,0.0
+no stops,low,fixed,0.3,1.49,,10.28,0.3
+no stops,low,rule,0.0,0.0,0.31,9.68,0.0
+no stops,low,ai,0.0,0.0,0.2,10.0,0.0
+no stops,low,ai_base_model,0.0,0.0,0.41,10.88,0.0
+no stops,high,fixed,0.3,1.49,,10.28,0.3
+no stops,high,rule,0.0,0.0,0.31,4.75,0.0
+no stops,high,ai,0.0,0.0,0.2,5.0,0.0
+no stops,high,ai_base_model,0.0,0.0,0.41,5.9,0.0

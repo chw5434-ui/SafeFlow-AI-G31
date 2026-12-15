@@ -1,0 +1,6 @@
+candidate,max_depth,min_samples_leaf,val_mae_s,selected
+Rule baseline (distance/speed),,,1.113,False
+Random Forest,12,5,1.157,False
+Random Forest,12,20,1.127,True
+Random Forest,20,5,1.166,False
+Random Forest,20,20,1.128,False

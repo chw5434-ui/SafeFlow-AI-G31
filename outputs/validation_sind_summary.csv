@@ -1,0 +1,9 @@
+,SinD (real),simulation (all types),simulation (adult+elderly),simulation (adult),SinD Chongqing,SinD Tianjin,SinD Xi'an
+crossings,51.0,2000.0,1412.0,999.0,15.0,28.0,8.0
+mean_speed_p15,1.081,0.69,0.899,1.0,0.986,1.107,1.374
+mean_speed_p50,1.347,1.096,1.194,1.27,1.222,1.197,1.551
+mean_speed_p85,1.601,1.455,1.538,1.578,1.469,1.505,1.663
+share_with_stop_pct,5.882,12.5,6.799,3.804,13.333,3.571,0.0
+stops_per_10m,0.072,0.252,0.104,0.05,0.174,0.025,0.0
+stop_duration_mean_s,2.8,2.935,2.368,1.453,3.22,0.7,0.0
+speed_cv_median,0.048,0.056,0.046,0.044,0.048,0.067,0.042

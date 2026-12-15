@@ -1,0 +1,578 @@
+[LED] connected to Arduino on COM3
+SafeFlow AI: http://127.0.0.1:8765
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT
+[Arduino] transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED
+[Arduino] REJECT transition
+[Arduino] REJECT transition
+[LED] Y  vehicle YELLOW / ped RED
+[LED] R  ALL RED
+[LED] W  vehicle RED / ped GREEN (WALK)
+[LED] R  ALL RED
+[LED] G  vehicle GREEN / ped RED

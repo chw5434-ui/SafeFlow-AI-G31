@@ -1,107 +1,128 @@
 # SafeFlow AI | Group 31
 
-ACDT 2026 · Project 2 · Standard Track
+ACDT 2026 · Project 2 · Standard Track · release `v1.0-final`
 
-SafeFlow AI compares three ways to allocate pedestrian crossing time at a simulated 10 m crosswalk. A single dashboard shows how a fixed timer, a speed-based rule and a trained Random Forest respond to the same movement. The program runs locally on a computer. All pedestrians and vehicle arrivals are simulated.
+SafeFlow AI predicts how many seconds a pedestrian still needs to finish crossing and holds vehicle
+red until they are across. A Random Forest re-predicts the remaining time every second from 15
+movement features; a separate occupancy check and the Arduino firmware keep vehicles red whatever the
+model says. On 1,000 held-out simulated crossings it gave too little initial protection less often
+than a fixed 20 s timer and a distance ÷ speed rule (table below; all differences p < 0.05).
 
-## Run the dashboard
+**Decision rule.** When a pedestrian is on the crosswalk and the protection time left is shorter than
+the model's newest estimate of their remaining crossing time, the system extends WALK to
+*now + estimate + margin* (5 s in high traffic, 10 s in low traffic) and keeps vehicles red, so that
+slow or stopping pedestrians finish crossing. If the controller stops sending for 2 s, the signal
+falls back to pedestrian red with flashing vehicle red.
 
-Use Python 3.11 or 3.12. On Windows, extract the entire project and double-click **START_WINDOWS.bat**. The first launch installs dependencies. Keep the terminal open while using the dashboard.
+All pedestrians and vehicles are simulated. The physical output is a five-LED signal head on an
+Arduino Uno, driven over USB by the laptop that runs the model.
 
-For manual setup, open a terminal in the folder containing this README.
+## Repository map
+
+| Path | What it is |
+|---|---|
+| `run.py` | Entry point: local web dashboard, live simulation, Arduino link (`--arduino COM3`) |
+| `dashboard.html` | Browser UI (Korean labels) |
+| `g31sim/` | Simulation, features, model, controllers, experiments (`group_live.py` is the live V2 loop) |
+| `g31sim/hardware.py` | USB serial link to the Arduino, heartbeat, wiring test |
+| `arduino/g31_traffic_light/` | Device code: LED states, interlock, all-red rule, 2 s fail-safe |
+| `outputs/rf_model.joblib` | Exported model: scikit-learn 1.8.0 RandomForestRegressor, 150 trees, depth 12, min leaf 20 |
+| `outputs/` | Dataset, metrics, experiment results, figures `fig1`–`fig8`, `stats/` |
+| `analysis/` | Hypothesis tests and bootstrap (`stats_report.py`), validation table (`validation_grid.py`) |
+| `measurement/` | Loop logger, latency / reliability analysis, fail-safe and failure-case logs |
+| `docs/` | Data Sheet, labelling protocol, source verification, hardware (parts list, wiring diagram) |
+| `CHANGELOG.md` | Every change made after the 9 Dec 2026 presentation |
+
+## Run it
+
+Python 3.11, 3.12 or 3.13 (newer versions have no prebuilt wheels for the pinned pandas / scikit-learn and fail to install; failure log F15). On Windows, extract the whole folder and double-click `START_WINDOWS.bat`.
+Otherwise:
 
 ```bash
 python -m venv .venv
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
-# macOS or Linux users should use this activation command instead
-# source .venv/bin/activate
+source .venv/bin/activate          # Windows: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python run.py
+python run.py                      # dashboard only, signals printed in the terminal
+python run.py --arduino COM3       # with the LED signal head (see docs/HARDWARE.md)
 ```
 
-Open http://127.0.0.1:8765 if the browser does not open automatically. The page needs the Python server. Use one browser tab per server. Press Ctrl+C in the terminal to stop it. The included model is ready to use.
+Open http://127.0.0.1:8765 if the browser does not open by itself. Keep one dashboard tab per server.
+Ctrl+C stops the server.
 
-## Try the V2 scenarios
+Hardware: wire five LEDs to D8–D12 through 330 Ω resistors ([wiring diagram](docs/wiring_diagram.png),
+[parts list](docs/HARDWARE.md)), upload the sketch, then check the wiring with
+`python -m g31sim.hardware --port COM3 --test`.
 
-The dashboard uses Korean labels. Choose automatic movement (자동 애니메이션), select a scenario and press Start (시작). Reset (초기화) between trials.
+## How it decides
 
-| Scenario | Settings | What to check |
-| --- | --- | --- |
-| Reverse movement | 뒤로 이동, 1 pedestrian, 2 m | P1 moves back near 4 m. Watch signed speed become negative and remaining distance increase. |
-| Long stop | 장시간 정지, 1 pedestrian, 120 s | P1 stops near 5 m. The fixed timer expires while vehicles remain red. Pause freezes the clock, so leave it running. |
-| Group crossing | 4 pedestrians, 양방향, 유형 혼합, 뒤로 이동 + 장시간 정지 | P1 receives both events. The other pedestrians continue. Check that vehicle green waits for the last exit and clearance. |
+1. Every 0.1 s, update 15 movement features per pedestrian from what has been observed so far
+   (current and average speeds, stops, distance left, distance ÷ speed estimates). Pedestrian type is
+   never an input.
+2. Every 1 s, predict each pedestrian's remaining time; the group estimate is the largest.
+3. At WALK start: protection = estimate + margin. Traffic class comes from the waiting queue
+   (20 or more vehicles = high) and stays fixed until the crossing ends.
+4. Every 1 s after that: if protection left < new estimate, extend to now + estimate + margin. Never shorten.
+5. Vehicle green needs an empty crosswalk, an expired deadline and 1 s all-red. This occupancy check
+   does not use the model. If protection expires with someone still on the crosswalk, the safety
+   override keeps vehicles red.
+6. Shadow baselines: the fixed 20 s timer and the rule see the same inputs every cycle and run their own
+   timers. Only the AI drives the LEDs; the others are logged (`rule_pred_s` in `measurement/` loop logs,
+   per-trial results in the dashboard and `trials.csv`).
 
-In manual mode, drag each pedestrian to the curb or select 모두 연석으로. Once WALK begins, drag each person forward or backward. Returning to the starting curb after entering counts as an exit. Download the individual CSV after everyone has exited. Up to 10 people can enter simultaneously.
+## Results (simulation)
 
-## How the controller works
+1,000 evaluation sessions never used for training or tuning, each run under both traffic conditions
+with all three controllers on the same trajectories (6,000 records). Primary metric: initial
+insufficient protection = first allocation shorter than the actual crossing.
 
-1. Observe each pedestrian every 0.1 s. A 3 s approach provides initial speed history.
-2. Once per second, estimate remaining time per person. The rule uses distance divided by speed and a separate stopped-person rule. The forest uses 15 movement features. The group estimate is the largest prediction among unfinished pedestrians.
-3. Fixed-time control allocates 20 s. Adaptive controllers add 10 s for low traffic or 5 s for high traffic. The initial queue determines traffic class, with 20 or more vehicles classified as high. When a new prediction exceeds the time left, the deadline extends by the amount needed to cover the prediction and margin. It never moves earlier.
-4. All three controllers hold vehicle red while anyone remains. Vehicle green requires an empty crossing, an expired deadline and a 1 s all-red interval. The selected controller drives the on-screen signal.
-
-## Model and data
-
-| Path | Purpose |
-| --- | --- |
-| [outputs/rf_model.joblib](outputs/rf_model.joblib) | Fitted scikit-learn 1.8.0 RandomForestRegressor, 150 trees, depth limit 12, minimum 20 samples per leaf |
-| [g31sim/features.py](g31sim/features.py) | Ordered input columns in FEATURES and movement history calculations |
-| [g31sim/model.py](g31sim/model.py) | Data generation, session split, validation, refitting and export |
-| [outputs/pedestrian_dataset.csv.gz](outputs/pedestrian_dataset.csv.gz) | 105,780 synthetic observations from 1,000 sessions |
-| [g31sim/group_live.py](g31sim/group_live.py) | V2 interactive simulation, group timing, occupancy and trace export |
-| [g31sim/control.py](g31sim/control.py) | Three controllers and protection timers |
-| [g31sim/config.py](g31sim/config.py) | Walking speed assumptions, source notes, traffic and timing parameters |
-| [g31sim/experiments.py](g31sim/experiments.py) | Single-pedestrian comparison and robustness experiments |
-
-The target is seconds until crossing completion. The session split is 700 training, 150 validation and 150 test. After tuning, the final model was refit on training and validation sessions. The held-out test set contains 1,804 one-second decision points. The forest achieved MAE 1.688 s and RMSE 4.474 s. See [model metrics](outputs/model_metrics.json).
-
-To run one prediction from the project root, use the installed environment and the trusted model included here.
-
-```python
-import pandas as pd
-from g31sim.features import FEATURES
-from g31sim.model import OUT, load_model
-
-data = pd.read_csv(OUT / "pedestrian_dataset.csv.gz")
-sample = data.loc[data["split"] == "test", FEATURES].iloc[:1]
-print(f"Predicted remaining time: {load_model().predict(sample.to_numpy())[0]:.2f} s")
-```
-
-## Results from the single-pedestrian benchmark
-
-The benchmark replays 1,000 fresh trajectories under two traffic conditions and three controllers, giving 6,000 paired records. Initial shortage means the original allocation was shorter than the actual crossing, before extensions or occupancy protection.
-
-| Traffic | Controller | Initial shortage | Mean excess red after exit | Mean extensions |
-| --- | --- | ---: | ---: | ---: |
-| Low | Fixed | 5.2% | 9.58 s | 0.000 |
+| Traffic | Controller | Initial shortage | Excess red after exit | Extensions / crossing |
+|---|---|---:|---:|---:|
+| Low | Fixed 20 s | 5.2% | 9.58 s | 0.000 |
 | Low | Rule | 2.8% | 10.18 s | 0.101 |
-| Low | AI | 2.1% | 10.80 s | 0.060 |
-| High | Fixed | 5.2% | 9.58 s | 0.000 |
+| Low | **AI** | **2.1%** | 10.80 s | 0.060 |
+| High | Fixed 20 s | 5.2% | 9.58 s | 0.000 |
 | High | Rule | 5.4% | 5.54 s | 0.231 |
-| High | AI | 4.0% | 6.17 s | 0.163 |
+| High | **AI** | **4.0%** | 6.17 s | 0.163 |
 
-Compared with the rule, AI reduced initial shortage by 0.7 percentage points in low traffic and 1.4 points in high traffic. It also added about 0.6 s of excess red per crossing in both conditions. [Summary](outputs/results_main_summary.csv) · [Session records](outputs/results_main_per_session.csv) · [Exploratory paired bootstrap](outputs/paired_bootstrap_exploratory.csv)
+Paired comparison, AI vs baseline (`outputs/stats/hypothesis_tests.csv`, `fig8_effect_ci.png`):
 
-## Verify or reproduce
+| Comparison | Reduction | 95% CI (bootstrap, 2,000) | AI better / worse sessions | Exact McNemar p |
+|---|---:|---|---:|---:|
+| Low · vs Fixed | 3.1 pp | [2.1, 4.2] | 31 / 0 | 9.3 × 10⁻¹⁰ |
+| Low · vs Rule | 0.7 pp | [0.2, 1.2] | 7 / 0 | 0.016 |
+| High · vs Fixed | 1.2 pp | [0.2, 2.2] | 20 / 8 | 0.036 |
+| High · vs Rule | 1.4 pp | [0.7, 2.2] | 14 / 0 | 0.00012 |
 
-Run the two test scripts from the project root. They exercise automatic and manual movement, occupied crossings, nondecreasing deadlines, return to origin, prolonged stops and groups of up to 10 people.
+Prediction accuracy on the 150 test sessions (1,804 one-second decisions): AI MAE 1.69 s, rule 1.70 s.
+The AI is less biased toward short estimates (mean error −0.43 s vs −1.18 s; too short 30% vs 71%),
+which is why it protects better at the same average error.
+
+## Reproduce
 
 ```bash
-python test_live.py
-python test_group_live.py
+python test_live.py && python test_group_live.py   # behaviour tests
+python analysis/stats_report.py                    # tests, CIs, targets, fig8 (reads outputs/ only)
+python analysis/validation_grid.py                 # validation MAE of every candidate model
+python -m g31sim.model                             # rebuild data + model (seeded, same result)
+python -m g31sim.experiments                       # 6,000-record benchmark and robustness
+python -m g31sim.sensitivity                       # assumption sensitivity, equal-buffer check
+python -m g31sim.validate_sind --data <SinD Data folder>   # optional real-trajectory check
 ```
 
-To rebuild the model and rerun the benchmark, stop the server and run these commands in a separate copy. They overwrite the corresponding artifacts in outputs/. The archived exploratory bootstrap is a separate analysis. Optional SinD validation requires an external dataset as described in g31sim/validate_sind.py.
-
-```bash
-python -m g31sim.model
-python -m g31sim.experiments
-```
+Run the rebuild commands in a copy: they overwrite files in `outputs/`.
 
 ## Scope and limitations
 
-- The delivered controller uses a point prediction plus fixed traffic-dependent margins. P90 regression and coverage remain proposed extensions.
-- The published comparison covers single-person synthetic sessions. V2 applies the same model individually to a group. Reverse speed is clipped to zero for inference. Reverse motion and prolonged stops test control behavior, and prediction accuracy for these cases remains unverified.
-- The original generator uses the positive target-minus-current speed gap in its stop hazard. This can increase stop probability during acceleration. Changing that assumption requires retraining and reevaluation.
-- Simulated positions provide occupancy directly. The prototype assumes simultaneous entry and omits crowd interactions. These results describe the simulation only.
+- Not implemented, although proposed in the slides: a P90 quantile model (the controller uses a point
+  estimate plus a fixed margin) and data collected at a mock intersection. Both are future work.
+- Synthetic data. Adult and elderly speeds come from field studies; stop rates are an assumption and
+  change every system's numbers several-fold (`results_sensitivity_summary.csv`).
+- Pedestrians slower than 0.45 m/s are outside the training range; there the AI is worse than the rule.
+- Reverse movement and long stops (V2) are handled by the occupancy check; prediction accuracy for
+  them is not validated.
+- Known generator issue (failure log F08): the stop hazard rises when a pedestrian accelerates.
+  Kept as presented so the reported numbers reproduce.
+- Inference runs on the laptop. The Uno is powered by the same USB cable, so unplugging it turns the
+  LEDs off instead of showing the fail-safe.
+
+Educational prototype. Not for use on real roads.

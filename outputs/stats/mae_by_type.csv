@@ -1,0 +1,5 @@
+,ai_mae,rule_mae
+adult,0.3,0.25
+child,1.59,1.66
+elderly,0.72,0.65
+limited_mobility,3.6,3.66
