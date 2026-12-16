@@ -80,8 +80,8 @@ would change the dataset, so they are kept and the difference is stated here.
 | Synthetic dataset | Created by the team; no personal data; shared with the repository |
 | Published statistics | Used as summary numbers with citation; no data copied |
 | SinD (validation only) | Public research dataset (GitHub SOTIF-AVLab/SinD); downloaded by each user, not redistributed here |
-| Field observation (C1 evidence) | Times and visual type only; no names, no faces; video deleted after timing (see `LABELLING_PROTOCOL.md` §4) |
-| Ethics approval | Not required for synthetic data; field observation is anonymous public observation |
+| Field observation | Not carried out (agreed scope: no experiments with real pedestrians; see `LABELLING_PROTOCOL.md` §4). Planned rules: times and visual type only, no names, no faces |
+| Ethics approval | Not required: synthetic data only, no human participants |
 
 ## 6. Known gaps
 

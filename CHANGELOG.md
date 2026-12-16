@@ -28,6 +28,8 @@ Base: `SafeFlow_G31_V2_MultiPedestrian`, the version demonstrated on 9 Dec 2026 
   validation candidate (depth 12, leaf 5) for the report's first-model/final-model table. Final model reproduces.
 - `g31sim/plots.py`: figure 1 legend moved above the plot so it no longer covers a bar; `fig1_primary_metric.png`
   redrawn from the same `results_main_per_session.csv` (values unchanged).
+- `docs/DATA_SHEET.md`, `docs/LABELLING_PROTOCOL.md`: field observation marked as planned but not carried out
+  (agreed scope), matching report Section 4.1.
 - `measurement/`: loop logger, latency and reliability analysis, fail-safe and failure-case templates.
 - `docs/`: Data Sheet, labelling protocol, source verification, hardware (parts, wiring diagram).
 - `config.py` comment: survey size corrected from 4,429 to 4,857 pedestrians (source check by Park Jihu); no value changed.

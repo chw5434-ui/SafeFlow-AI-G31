@@ -30,8 +30,8 @@ The label is written by code, not by people, so the same rule applies to every r
 
 The rubric asks two people to double-label at least 10 % of the data. For computed labels the
 equivalent check is that the rule is deterministic: regenerating the dataset with the same seed gives
-identical labels, which `python -m g31sim.model` reproduces. Double labelling is applied to the one
-dataset labelled by people, the field observation below.
+identical labels, which `python -m g31sim.model` reproduces. Double labelling was planned for the one
+dataset that people would label, the field observation below, which was not carried out (see section 4).
 
 ## 2. Pedestrian type
 
@@ -43,7 +43,12 @@ input**, because the system has no camera and must not infer age or disability.
 By session, 70 / 15 / 15, seed 0 (`split_sessions`). Never by row, so the frames of one crossing
 never sit in two sets. The test set was used once, after the hyperparameters were fixed on validation.
 
-## 4. Field observation (problem evidence, external check)
+## 4. Field observation (planned protocol, not carried out)
+
+**Status (16 Dec 2026):** no field observation was carried out. The agreed project scope (Prof. Hokyoung
+Blake Ryu, approved 12 Nov 2026, confirmed 25 Nov 2026) excluded experiments with real pedestrians and
+took pedestrian parameters from published studies; realism was checked against the public SinD dataset
+instead. The protocol below is kept for the next step (on-site collection, report Section 8.3).
 
 People time these crossings, so this part needs a rule book and a second rater.
 
