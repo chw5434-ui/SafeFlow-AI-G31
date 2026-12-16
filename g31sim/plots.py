@@ -50,8 +50,11 @@ def make_plots(main_df, rob_df):
     vals = {s: [100 * g.initial_insufficient.mean()[(s, t)] for t in traffic] for s in SYSTEMS}
     _grouped(ax, tnames, vals, "{:.1f}%", "Crossings with insufficient initial protection (%)")
     ax.set_title("Primary metric: initial insufficient protection time rate\n(lower is safer)",
-                 color=TEXT, fontsize=11, loc="left")
-    ax.legend(frameon=False, fontsize=8, loc="upper left")
+                 color=TEXT, fontsize=11, loc="left", pad=24)
+    # legend in its own row above the plot so it never covers a bar or its label
+    ax.legend(frameon=False, fontsize=8, loc="lower left", bbox_to_anchor=(0, 1.0), ncol=3,
+              borderaxespad=0.2)
+    ax.set_ylim(0, max(max(v) for v in vals.values()) * 1.12)
     fig.tight_layout(); fig.savefig(OUT / "fig1_primary_metric.png"); plt.close(fig)
 
     # 2. secondary metrics -----------------------------------------------

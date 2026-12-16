@@ -22,6 +22,12 @@ Base: `SafeFlow_G31_V2_MultiPedestrian`, the version demonstrated on 9 Dec 2026 
 - Re-ran `g31sim.validate_sind` on the SinD pedestrian tracks (Tianjin 8_2_1, Chongqing 6_22_NR_1,
   Xi'an_412_m1): `outputs/validation_sind_*.csv`. 51 crossings by 49 pedestrians; matches the presented values.
 - `measurement/runs/`: hardware results of 14 Dec 2026 (30 staged trials, 65-min unattended run, server console).
+- 15 Dec 2026: F01 before/after comparison on hardware (V2 vs v1.0-final) and five fail-safe tests
+  (`measurement/failsafe_test_results_20261215.csv`). Failure log updated (F01, F04, F14) and F17 added.
+- `analysis/first_model_test.py` -> `outputs/stats/first_model_test.csv`: locked-test accuracy of the first
+  validation candidate (depth 12, leaf 5) for the report's first-model/final-model table. Final model reproduces.
+- `g31sim/plots.py`: figure 1 legend moved above the plot so it no longer covers a bar; `fig1_primary_metric.png`
+  redrawn from the same `results_main_per_session.csv` (values unchanged).
 - `measurement/`: loop logger, latency and reliability analysis, fail-safe and failure-case templates.
 - `docs/`: Data Sheet, labelling protocol, source verification, hardware (parts, wiring diagram).
 - `config.py` comment: survey size corrected from 4,429 to 4,857 pedestrians (source check by Park Jihu); no value changed.
